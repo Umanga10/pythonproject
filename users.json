@@ -1,0 +1,86 @@
+{
+    "Umanga": {
+        "password": "$2b$12$6sUOZiz1Cqq1soumFdg4Pu8y8uYBACsRhlynyYcA7ZpOauebsbRVi",
+        "email": "umanga@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "Anjan": {
+        "password": "$2b$12$kIg9XrZ2/Mdpr1aIoziiA.6ohv1ydc6VSm9lG55v.fKahhgDMRd9K",
+        "email": "anjan@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "testuser": {
+        "password": "$2b$12$Z54f4tzk/J7jK2GoUHuQSeO1k1aXBu5caHVCB66XJUl7G1zcL77pa",
+        "email": "test@gmail.com",
+        "failed_attempts": 5,
+        "locked_until": 1777903893.491908
+    },
+    "User1": {
+        "password": "$2b$12$MZzxv5wbDNre0bglqV3w7u3hpepvMv3WFybrQnseLyvffQF4NcHzC",
+        "email": "user@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "User": {
+        "password": "$2b$12$1kxDD6VPtTsNmAIIROQ7ueOVPdK8JPya0BEx8j5iNj44O355YYqHC",
+        "email": "user@gmail.com",
+        "failed_attempts": 5,
+        "locked_until": 1777909676.0739632
+    },
+    "Admin": {
+        "password": "$2b$12$vfvgFls0Y4EjgYOPo1fosOX.KNQYuxGJj.mwOjQHSN/tT5/IlRBU.",
+        "email": "admin@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "Umanga1": {
+        "password": "$2b$12$n3N017so/k7JiLrewWTYlOOH1tq1rLGQdhZeME2Ml8hw7itNNqr6y",
+        "email": "umanga@gmail.com",
+        "failed_attempts": 5,
+        "locked_until": 1777910638.4550142
+    },
+    "Anish": {
+        "password": "$2b$12$kEWSpzt9DTCBIPJheCHQQ.iLWB/z/B4WHEo8W4m/cPOOkkP8qJEzq",
+        "email": "anish@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "MDNizam": {
+        "password": "$2b$12$EqdZFYGExxiRMfRc9GQ5iuM6dYEmt.PZkuQEo2yeRzBAjM4pbEfeS",
+        "email": "nizam@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "hello": {
+        "password": "$2b$12$hmP2ZStAcTGEH0Dxr8FMreuXjR7X9BNQ4HGwU.SlOSGFopcQIbSwC",
+        "email": "hello@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "HELLO": {
+        "password": "$2b$12$Ehp2VHxZQ6yUiAzq5.ZYbujGs7OtzYdvI.36vLxM.AKnNcReM7RXC",
+        "email": "hello@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "Krish": {
+        "password": "$2b$12$WALHxiRS0WBPtC3u1OCVOOcQS2THuTS4IVIruTbYExwajVFnMlavq",
+        "email": "krish@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "krish": {
+        "password": "$2b$12$XMxeftmDrNsLK3g1apeNWe7uq15Bjh4kaLTExR2XG4s8e5x4iiZs.",
+        "email": "krish@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    },
+    "ankit": {
+        "password": "$2b$12$4jKlN.Vw6Cg66MfBNj.H4u7JV8YIrxEIVeUXsEopNl4eGx4Fpdg2K",
+        "email": "ankit@gmail.com",
+        "failed_attempts": 0,
+        "locked_until": 0
+    }
+}
